@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.upwork.com/freelancers/~01fc467d3eefaf39f3"><img src="https://img.shields.io/badge/Hire_me-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Hire me on Upwork"/></a>
   <a href="mailto:gurupraman@yahoo.com"><img src="https://img.shields.io/badge/Email-gurupraman%40yahoo.com-6366f1?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Open_to-freelance_work-a855f7?style=for-the-badge" alt="Open to freelance work"/>
 </p>
 
 ## 👋 About me
@@ -51,15 +49,3 @@ Currently a Software Engineer at Amazon. Previously at Zoho.
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 </p>
-
-## 💼 Work with me
-
-I take on freelance projects such as:
-
-- Building or fixing Airflow + Spark pipelines
-- Moving reports and ETL to AWS (Redshift, EMR, Glue)
-- Adding data-quality checks to an existing pipeline
-- Connecting your database to Claude with a custom MCP server
-- Workflow automation with n8n and AI
-
-📫 **Email:** gurupraman@yahoo.com · 🟢 **Upwork:** [Hire me on Upwork](https://www.upwork.com/freelancers/~01fc467d3eefaf39f3)
